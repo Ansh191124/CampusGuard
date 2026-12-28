@@ -2,6 +2,10 @@
 
 **QR-Based Campus Security & Real-Time Occupancy Management System**
 
+**Live app:** https://entrope.vercel.app
+
+**Built with:** Next.js, TypeScript, PostgreSQL, Prisma, WebSockets, and React Native (Expo) for mobile
+
 CampusGuard is a security/access-control system, not an attendance app. It tracks who is
 physically inside a campus or building right now, using short-lived, single-use, server-issued
 QR sessions scanned by authenticated students at staffed gates. The backend — never the
@@ -294,8 +298,8 @@ Full reference in [`docs/API.md`](docs/API.md). Every endpoint requires an authe
 Requires Node.js 20+ and PostgreSQL 14+ (either via Docker or a native install).
 
 ```bash
-git clone <this-repo>
-cd Project-Entrop
+git clone https://github.com/Ansh191124/Entrope.git
+cd Entrope
 npm install
 cp .env.example .env
 # edit .env — set JWT_SECRET and QR_SECRET (e.g. `openssl rand -hex 32` for each)
