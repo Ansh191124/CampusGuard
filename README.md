@@ -299,7 +299,7 @@ Requires Node.js 20+ and PostgreSQL 14+ (either via Docker or a native install).
 
 ```bash
 git clone https://github.com/Ansh191124/Entrope.git
-cd Project-Entrop
+cd Entrope
 npm install
 cp .env.example .env
 # edit .env — set JWT_SECRET and QR_SECRET (e.g. `openssl rand -hex 32` for each)
